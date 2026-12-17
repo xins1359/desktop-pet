@@ -1,0 +1,7 @@
+# 编译产物
+build/
+dist/
+*.spec
+.build-venv/
+__pycache__/
+*.pyc
