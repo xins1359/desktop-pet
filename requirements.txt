@@ -1,2 +1,2 @@
 PySide6>=6.4
-pynput>=1.7
+pynput>=1.7; sys_platform != "win32"

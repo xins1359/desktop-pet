@@ -7,10 +7,7 @@ cd "$(dirname "$0")"
 PY=.build-venv/bin/python
 $PY -m pip install -r requirements.txt pyinstaller
 $PY make_icon.py
-$PY -m PyInstaller --noconfirm --clean --onefile --windowed --name vibe-pet \
-    --add-data "assets/icon.png:assets" \
-    --hidden-import pynput.keyboard._xorg --hidden-import pynput.mouse._xorg \
-    pet.py
+$PY -m PyInstaller --noconfirm --clean pet.spec
 
 # Linux 可执行文件本身不带图标，通过 .desktop 文件显示图标
 cp assets/icon.png dist/vibe-pet.png

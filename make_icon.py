@@ -23,6 +23,7 @@ def render(size):
     p.setBrush(QColor(255, 214, 170))
     p.drawRoundedRect(QRectF(8, 8, 240, 240), 56, 56)
     scene = Scene("cat")
+    scene.init_mode("play")  # 不戴工作模式的眼镜
     scene.hp, scene.eye = 1.0, QPointF(0, 1)
     p.translate(128, 140)
     p.scale(1.55, 1.55)
